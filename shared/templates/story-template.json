@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "story_id": "story_001",
+  "title": "Working title",
+  "synopsis": "Short synopsis of the complete story.",
+  "acts": [
+    {
+      "act_id": "act_001",
+      "name": "Beginning",
+      "description": "Setup and inciting incident.",
+      "duration_frames": 192
+    },
+    {
+      "act_id": "act_002",
+      "name": "Conflict",
+      "description": "Escalating obstacles and midpoint turn.",
+      "duration_frames": 336
+    },
+    {
+      "act_id": "act_003",
+      "name": "Resolution",
+      "description": "Climax and resolution.",
+      "duration_frames": 192
+    }
+  ],
+  "ending": "How the story resolves.",
+  "metadata": {}
+}

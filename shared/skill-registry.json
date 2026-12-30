@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0.0",
+  "registry_version": "1.0.0",
+  "master_skill": "animflow-orchestrator",
+  "skills": [
+    {
+      "name": "animflow-orchestrator",
+      "version": "1.0.0",
+      "category": "master",
+      "description": "Master animation production director that understands requests, plans tasks, selects specialized skills from the shared registry, manages dependencies and approvals, validates outputs, plans incremental revisions and summarizes delivery.",
+      "path": "skills/master/animflow-orchestrator/SKILL.md",
+      "inputs": [
+        "user_request",
+        "project_context",
+        "existing_assets",
+        "approval_policy"
+      ],
+      "outputs": [
+        "production_plan",
+        "production_report"
+      ],
+      "dependencies": [],
+      "tags": [
+        "master",
+        "orchestration",
+        "production-planning",
+        "skill-routing",
+        "quality-gates",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "production_plan": "shared/schemas/production-plan.schema.json",
+        "production_report": "shared/schemas/production-report.schema.json"
+      }
+    },
+    {
+      "name": "idea-development",
+      "version": "1.0.0",
+      "category": "creative",
+      "description": "Develop a raw animation idea into a clear, producible concept with a logline, theme, characters, conflict, goal, tone, style and duration fit.",
+      "path": "skills/creative/idea-development/SKILL.md",
+      "inputs": [
+        "user_idea",
+        "genre",
+        "target_audience",
+        "duration_seconds",
+        "visual_style",
+        "tone",
+        "constraints"
+      ],
+      "outputs": [
+        "idea"
+      ],
+      "dependencies": [],
+      "tags": [
+        "idea",
+        "creative-development",
+        "concept",
+        "logline",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "idea": "shared/schemas/idea.schema.json"
+      }
+    },
+    {
+      "name": "story-writing",
+      "version": "1.0.0",
+      "category": "creative",
+      "description": "Expand an animation idea into a complete, causally structured story with acts, character goals, conflict escalation, turning points and an explicit ending.",
+      "path": "skills/creative/story-writing/SKILL.md",
+      "inputs": [
+        "idea",
+        "characters",
+        "genre",
+        "duration_seconds",
+        "tone",
+        "visual_style"
+      ],
+      "outputs": [
+        "story"
+      ],
+      "dependencies": [
+        "idea-development"
+      ],
+      "tags": [
+        "story",
+        "narrative",
+        "three-act",
+        "creative-development",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "story": "shared/schemas/story.schema.json"
+      }
+    },
+    {
+      "name": "script-writing",
+      "version": "1.0.0",
+      "category": "creative",
+      "description": "Convert a structured story into a scene-by-scene animation script with visible action, timed scenes, dialogue or narration, and sound cues for storyboarding.",
+      "path": "skills/creative/script-writing/SKILL.md",
+      "inputs": [
+        "story",
+        "characters",
+        "scenes",
+        "duration_frames",
+        "fps",
+        "dialogue_language",
+        "target_audience"
+      ],
+      "outputs": [
+        "script"
+      ],
+      "dependencies": [
+        "story-writing"
+      ],
+      "tags": [
+        "script",
+        "screenplay",
+        "scenes",
+        "dialogue",
+        "sound-cues",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "script": "shared/schemas/script.schema.json"
+      }
+    },
+    {
+      "name": "storyboard-generation",
+      "version": "1.0.0",
+      "category": "storyboard",
+      "description": "Convert a scene-by-scene script into a structured storyboard of timed shots with framing, composition, character and environment references, action and dialogue.",
+      "path": "skills/storyboard/storyboard-generation/SKILL.md",
+      "inputs": [
+        "script",
+        "visual_style",
+        "characters",
+        "scenes",
+        "aspect_ratio",
+        "fps"
+      ],
+      "outputs": [
+        "storyboard"
+      ],
+      "dependencies": [
+        "script-writing"
+      ],
+      "tags": [
+        "storyboard",
+        "shots",
+        "framing",
+        "continuity",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "storyboard": "shared/schemas/storyboard.schema.json"
+      }
+    },
+    {
+      "name": "shot-planning",
+      "version": "1.0.0",
+      "category": "storyboard",
+      "description": "Turn a storyboard shot into a professional, model-independent shot plan with camera framing, movement, composition layers, continuity and generation description.",
+      "path": "skills/storyboard/shot-planning/SKILL.md",
+      "inputs": [
+        "storyboard",
+        "shot_description",
+        "visual_style",
+        "camera_preferences",
+        "duration_frames"
+      ],
+      "outputs": [
+        "shot_plan"
+      ],
+      "dependencies": [
+        "storyboard-generation"
+      ],
+      "tags": [
+        "shot-planning",
+        "camera",
+        "composition",
+        "continuity",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "shot_plan": "shared/schemas/shot.schema.json"
+      }
+    },
+    {
+      "name": "character-design",
+      "version": "1.0.0",
+      "category": "character",
+      "description": "Design a reusable animation character profile from story context, personality, visual style and production requirements, with silhouette, palette, views and expressions.",
+      "path": "skills/character/character-design/SKILL.md",
+      "inputs": [
+        "character_description",
+        "personality",
+        "story_context",
+        "visual_style",
+        "species",
+        "costume_preferences",
+        "reference_images"
+      ],
+      "outputs": [
+        "character_profile"
+      ],
+      "dependencies": [],
+      "tags": [
+        "character-design",
+        "character-profile",
+        "model-sheet",
+        "silhouette",
+        "color-palette",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "character_profile": "shared/schemas/character.schema.json"
+      }
+    },
+    {
+      "name": "character-consistency",
+      "version": "1.0.0",
+      "category": "character",
+      "description": "Extract canonical character identity anchors and produce prioritized consistency constraints and correction guidance for a target shot, image or video generation task.",
+      "path": "skills/character/character-consistency/SKILL.md",
+      "inputs": [
+        "character_profile",
+        "reference_images",
+        "target_shot",
+        "target_pose",
+        "target_expression",
+        "target_costume"
+      ],
+      "outputs": [
+        "consistency_constraints"
+      ],
+      "dependencies": [
+        "character-design"
+      ],
+      "tags": [
+        "character-consistency",
+        "identity",
+        "constraints",
+        "continuity",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "consistency_constraints": "shared/schemas/character-consistency.schema.json"
+      }
+    },
+    {
+      "name": "scene-design",
+      "version": "1.0.0",
+      "category": "scene",
+      "description": "Design an animation environment with spatial layers, lighting, atmosphere, color palette, character placement and aspect-ratio aware composition.",
+      "path": "skills/scene/scene-design/SKILL.md",
+      "inputs": [
+        "scene_description",
+        "story_context",
+        "visual_style",
+        "time_of_day",
+        "environment_type",
+        "character_requirements",
+        "aspect_ratio"
+      ],
+      "outputs": [
+        "scene_profile"
+      ],
+      "dependencies": [],
+      "tags": [
+        "scene-design",
+        "environment",
+        "background",
+        "lighting",
+        "layout",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "scene_profile": "shared/schemas/scene.schema.json"
+      }
+    },
+    {
+      "name": "image-generation",
+      "version": "1.0.0",
+      "category": "production",
+      "description": "Convert character, scene, prop and storyboard designs into a model-independent image generation brief with references, negative constraints, aspect ratio and result acceptance.",
+      "path": "skills/production/image-generation/SKILL.md",
+      "inputs": [
+        "image_purpose",
+        "visual_description",
+        "visual_style",
+        "reference_images",
+        "character_constraints",
+        "scene_constraints",
+        "aspect_ratio",
+        "quality_requirements",
+        "result_metadata"
+      ],
+      "outputs": [
+        "image_generation"
+      ],
+      "dependencies": [],
+      "tags": [
+        "image-generation",
+        "prompt",
+        "reference-assets",
+        "quality-check",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "image_generation": "shared/schemas/image-generation.schema.json"
+      }
+    },
+    {
+      "name": "animation-planning",
+      "version": "1.0.0",
+      "category": "animation",
+      "description": "Convert a storyboard shot and shot plan into a frame-accurate animation plan with character motions, ordered keyframes, interpolation and camera animation timing.",
+      "path": "skills/animation/animation-planning/SKILL.md",
+      "inputs": [
+        "storyboard",
+        "shot_plan",
+        "character_profiles",
+        "scene_design",
+        "duration_frames",
+        "fps",
+        "motion_style"
+      ],
+      "outputs": [
+        "animation_plan"
+      ],
+      "dependencies": [
+        "storyboard-generation",
+        "shot-planning"
+      ],
+      "tags": [
+        "animation-planning",
+        "keyframes",
+        "timing",
+        "motion",
+        "camera-animation",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "animation_plan": "shared/schemas/animation.schema.json"
+      }
+    },
+    {
+      "name": "video-generation",
+      "version": "1.0.0",
+      "category": "production",
+      "description": "Convert shot plans, animation plans and character/scene references into a model-independent video generation task with motion requirements, capability checks and result acceptance.",
+      "path": "skills/production/video-generation/SKILL.md",
+      "inputs": [
+        "shot_plan",
+        "animation_plan",
+        "character_references",
+        "scene_references",
+        "start_frame",
+        "end_frame",
+        "duration_frames",
+        "fps",
+        "aspect_ratio",
+        "backend_capabilities"
+      ],
+      "outputs": [
+        "video_generation"
+      ],
+      "dependencies": [
+        "shot-planning",
+        "animation-planning"
+      ],
+      "tags": [
+        "video-generation",
+        "prompt",
+        "motion",
+        "reference-assets",
+        "capability-check",
+        "animation"
+      ],
+      "approval": false,
+      "output_schemas": {
+        "video_generation": "shared/schemas/video-generation.schema.json"
+      }
+    },
+    {
+      "name": "video-review-and-export",
+      "version": "1.0.0",
+      "category": "production",
+      "description": "Review generated video assets for technical integrity, visual consistency, motion quality and continuity, produce an issue report and define final export settings.",
+      "path": "skills/production/video-review-and-export/SKILL.md",
+      "inputs": [
+        "video_assets",
+        "storyboard",
+        "character_profiles",
+        "animation_plan",
+        "target_resolution",
+        "target_fps",
+        "export_format",
+        "project_context"
+      ],
+      "outputs": [
+        "review_report"
+      ],
+      "dependencies": [
+        "video-generation"
+      ],
+      "tags": [
+        "video-review",
+        "quality-check",
+        "export",
+        "continuity",
+        "animation"
+      ],
+      "approval": true,
+      "output_schemas": {
+        "review_report": "shared/schemas/review.schema.json"
+      }
+    }
+  ],
+  "metadata": {
+    "skill_count": 13,
+    "specialized_skill_count": 12,
+    "design_doc": "docs/design.md"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "asset_id": "asset_001",
+  "asset_type": "image",
+  "name": "Asset name",
+  "description": "What the asset shows and where it is used.",
+  "file_uri": "assets/asset_001.png",
+  "mime_type": "image/png",
+  "version": 1,
+  "source_skill": "image-generation",
+  "source_task_id": "task_009",
+  "metadata": {}
+}

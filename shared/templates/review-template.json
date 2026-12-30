@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "review_id": "review_001",
+  "asset_id": "video_001",
+  "technical_check": {
+    "file_valid": true,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "duration_frames": 96
+  },
+  "visual_check": {
+    "character_consistency": "passed",
+    "scene_consistency": "passed",
+    "motion_quality": "passed",
+    "composition": "passed"
+  },
+  "issues": [],
+  "export": {
+    "format": "mp4",
+    "resolution": "1920x1080",
+    "fps": 24,
+    "status": "ready_for_export"
+  },
+  "metadata": {}
+}

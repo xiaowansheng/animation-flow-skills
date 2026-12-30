@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "idea_id": "idea_001",
+  "title": "Working title",
+  "logline": "One sentence describing protagonist, goal and obstacle.",
+  "theme": "Core theme",
+  "genre": "Genre",
+  "target_audience": "Target audience",
+  "tone": "Tone",
+  "visual_style": "Visual style",
+  "duration_seconds": 30,
+  "main_characters": [
+    "character_001"
+  ],
+  "story_conflict": "What prevents the protagonist from succeeding.",
+  "story_goal": "What the protagonist wants.",
+  "creative_direction": "How the idea should feel on screen.",
+  "metadata": {}
+}

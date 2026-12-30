@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "storyboard_id": "storyboard_001",
+  "aspect_ratio": "16:9",
+  "fps": 24,
+  "total_duration_frames": 96,
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "scene_id": "scene_001",
+      "duration_frames": 96,
+      "shot_type": "wide_shot",
+      "camera_angle": "eye_level",
+      "composition": "Describe subject placement and focal point.",
+      "visual_description": "Describe what the viewer sees.",
+      "character_ids": [
+        "character_001"
+      ],
+      "environment_id": "scene_env_001",
+      "action": "Action performed in the shot.",
+      "dialogue": null
+    }
+  ],
+  "metadata": {}
+}

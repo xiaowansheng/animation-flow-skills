@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animflow.dev/schemas/animation.schema.json",
+  "title": "Animation Plan",
+  "description": "Frame-accurate animation plan. Motions may use pose keyframes (animation-planning output) or property/value tracks (protocol 7.7).",
+  "type": "object",
+  "required": [
+    "animation_id",
+    "shot_id",
+    "fps",
+    "duration_frames",
+    "motions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0"
+    },
+    "animation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "motions": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "required": [
+              "motion_id",
+              "character_id",
+              "action",
+              "start_frame",
+              "end_frame",
+              "keyframes",
+              "interpolation"
+            ],
+            "properties": {
+              "motion_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "character_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "action": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start_frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "keyframes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "frame",
+                    "pose"
+                  ],
+                  "properties": {
+                    "frame": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "pose": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "position": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "notes": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "minItems": 1
+              },
+              "interpolation": {
+                "type": "string",
+                "enum": [
+                  "linear",
+                  "ease",
+                  "ease_in",
+                  "ease_out",
+                  "ease_in_out",
+                  "smooth",
+                  "step",
+                  "bezier",
+                  "spring"
+                ]
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": true
+          },
+          {
+            "type": "object",
+            "required": [
+              "motion_id",
+              "character_id",
+              "property",
+              "keyframes",
+              "interpolation"
+            ],
+            "properties": {
+              "motion_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "character_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "property": {
+                "type": "string",
+                "minLength": 1
+              },
+              "keyframes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "frame",
+                    "value"
+                  ],
+                  "properties": {
+                    "frame": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "value": {
+                      "type": [
+                        "number",
+                        "string",
+                        "boolean",
+                        "array",
+                        "object"
+                      ]
+                    },
+                    "notes": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "minItems": 1
+              },
+              "interpolation": {
+                "type": "string",
+                "enum": [
+                  "linear",
+                  "ease",
+                  "ease_in",
+                  "ease_out",
+                  "ease_in_out",
+                  "smooth",
+                  "step",
+                  "bezier",
+                  "spring"
+                ]
+              },
+              "action": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start_frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": true
+          }
+        ]
+      }
+    },
+    "camera_animation": {
+      "type": "object",
+      "required": [
+        "type",
+        "start_frame",
+        "end_frame",
+        "direction"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

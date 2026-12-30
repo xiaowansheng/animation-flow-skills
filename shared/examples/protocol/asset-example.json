@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "asset_id": "asset_cat_001",
+  "asset_type": "character_design",
+  "name": "Little Cat turnaround",
+  "description": "Front, side and back views of a small round orange cat with a white chest and a red scarf.",
+  "file_uri": "assets/characters/character-cat.png",
+  "mime_type": "image/png",
+  "version": 1,
+  "source_skill": "image-generation",
+  "source_task_id": "task_009",
+  "metadata": {
+    "character_id": "character_cat",
+    "based_on": "character-cat.json"
+  }
+}

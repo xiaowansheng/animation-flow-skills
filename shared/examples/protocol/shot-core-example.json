@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_001",
+  "scene_id": "scene_001",
+  "duration_frames": 96,
+  "fps": 24,
+  "camera": {
+    "shot_type": "wide_shot",
+    "angle": "eye_level",
+    "movement": "static"
+  },
+  "character_ids": [
+    "character_cat"
+  ],
+  "description": "A cat walks through the forest.",
+  "assets": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "character_cat",
+  "name": "Little Cat",
+  "visual_style": "2d_cartoon",
+  "appearance": {
+    "body_shape": "small_round",
+    "main_color": "orange",
+    "eye_color": "green"
+  },
+  "identity_constraints": [
+    "orange fur",
+    "white chest",
+    "red scarf"
+  ],
+  "reference_assets": [
+    "asset_cat_001"
+  ],
+  "metadata": {}
+}

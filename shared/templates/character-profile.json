@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "character_001",
+  "name": "Character name",
+  "role": "Protagonist",
+  "species": "Species",
+  "personality": [
+    "Trait one",
+    "Trait two"
+  ],
+  "appearance": {
+    "body_shape": "Describe silhouette and proportions.",
+    "main_color": "orange",
+    "fur_color": "Orange",
+    "eye_color": "Green",
+    "distinctive_features": [
+      "Distinctive feature one"
+    ]
+  },
+  "color_palette": [
+    "#F4A340",
+    "#FFFFFF",
+    "#D94B40"
+  ],
+  "design_views": [
+    "front",
+    "side",
+    "back"
+  ],
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised"
+  ],
+  "identity_constraints": [
+    "Preserve body shape and core color palette."
+  ],
+  "reference_assets": [],
+  "visual_style": "Visual style",
+  "metadata": {}
+}

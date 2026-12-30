@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animflow.dev/schemas/character.schema.json",
+  "title": "Character",
+  "description": "Reusable animation character profile and/or core protocol character record.",
+  "type": "object",
+  "required": [
+    "character_id",
+    "name",
+    "visual_style",
+    "appearance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0"
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "type": "string",
+      "minLength": 1
+    },
+    "species": {
+      "type": "string",
+      "minLength": 1
+    },
+    "age": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "personality": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "appearance": {
+      "type": "object",
+      "required": [
+        "body_shape"
+      ],
+      "properties": {
+        "body_shape": {
+          "type": "string",
+          "minLength": 1
+        },
+        "main_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fur_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "skin_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hair_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "eye_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "distinctive_features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "color_palette": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "minItems": 1
+    },
+    "design_views": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "costume": {
+      "type": "object",
+      "required": [
+        "description"
+      ],
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "identity_constraints": {
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "object"
+        ]
+      }
+    },
+    "reference_assets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "visual_style": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

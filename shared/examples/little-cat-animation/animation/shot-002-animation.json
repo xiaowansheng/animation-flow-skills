@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_002",
+  "shot_id": "shot_002",
+  "fps": 24,
+  "duration_frames": 96,
+  "motions": [
+    {
+      "motion_id": "motion_002_1",
+      "character_id": "character_cat",
+      "action": "stop, look back and speak",
+      "start_frame": 0,
+      "end_frame": 72,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "walking_forward"
+        },
+        {
+          "frame": 12,
+          "pose": "stop_pose"
+        },
+        {
+          "frame": 24,
+          "pose": "look_back"
+        },
+        {
+          "frame": 48,
+          "pose": "shoulders_drop"
+        },
+        {
+          "frame": 72,
+          "pose": "speak_question"
+        }
+      ],
+      "interpolation": "smooth"
+    }
+  ],
+  "camera_animation": {
+    "type": "slow_push_in",
+    "start_frame": 0,
+    "end_frame": 96,
+    "direction": "inward"
+  }
+}

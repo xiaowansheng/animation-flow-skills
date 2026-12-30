@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animflow.dev/schemas/error.schema.json",
+  "title": "AnimFlow Error",
+  "description": "Unified error output used by all skills.",
+  "type": "object",
+  "required": [
+    "status",
+    "error"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0"
+    },
+    "status": {
+      "const": "failed"
+    },
+    "error": {
+      "type": "object",
+      "required": [
+        "code",
+        "message",
+        "details",
+        "recoverable"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "INVALID_INPUT",
+            "MISSING_CONTEXT",
+            "INVALID_REFERENCE",
+            "SCHEMA_ERROR",
+            "CONSTRAINT_CONFLICT",
+            "GENERATION_FAILED",
+            "QUALITY_FAILED",
+            "UNSUPPORTED_CAPABILITY"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "recoverable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

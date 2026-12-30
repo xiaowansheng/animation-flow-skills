@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "forest_001",
+  "name": "Enchanted Forest",
+  "environment_type": "forest",
+  "time_of_day": "day",
+  "visual_style": "2D cartoon",
+  "atmosphere": "Warm and magical",
+  "aspect_ratio": "16:9",
+  "layout": {
+    "foreground": [
+      "grass",
+      "flowers"
+    ],
+    "midground": [
+      "trees",
+      "walking_path"
+    ],
+    "background": [
+      "distant_trees",
+      "sky"
+    ]
+  },
+  "lighting": {
+    "type": "soft_daylight",
+    "direction": "top_left"
+  },
+  "color_palette": [
+    "#83B96C",
+    "#B9D99B",
+    "#E9D9A6"
+  ],
+  "character_placement": [
+    "center_path"
+  ],
+  "reference_assets": [
+    "asset_forest_001"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_001",
+  "shot_id": "shot_001",
+  "fps": 24,
+  "duration_frames": 96,
+  "motions": [
+    {
+      "motion_id": "motion_001",
+      "character_id": "character_cat",
+      "property": "position.x",
+      "keyframes": [
+        {
+          "frame": 0,
+          "value": 100
+        },
+        {
+          "frame": 24,
+          "value": 200
+        }
+      ],
+      "interpolation": "linear"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_004",
+  "shot_id": "shot_004",
+  "fps": 24,
+  "duration_frames": 192,
+  "motions": [
+    {
+      "motion_id": "motion_004_1",
+      "character_id": "character_cat",
+      "action": "startle, curl up, perk ears and call out",
+      "start_frame": 0,
+      "end_frame": 144,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "alert_stand"
+        },
+        {
+          "frame": 12,
+          "pose": "twig_snap_startle"
+        },
+        {
+          "frame": 24,
+          "pose": "spin"
+        },
+        {
+          "frame": 36,
+          "pose": "curled_low"
+        },
+        {
+          "frame": 72,
+          "pose": "hold_curl"
+        },
+        {
+          "frame": 96,
+          "pose": "ear_perk"
+        },
+        {
+          "frame": 120,
+          "pose": "look_toward_chirp"
+        },
+        {
+          "frame": 144,
+          "pose": "speak_hello"
+        }
+      ],
+      "interpolation": "smooth"
+    },
+    {
+      "motion_id": "motion_004_2",
+      "character_id": "character_cat",
+      "action": "tail tucks then lifts with hope",
+      "start_frame": 0,
+      "end_frame": 144,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "tail_neutral"
+        },
+        {
+          "frame": 24,
+          "pose": "tail_tuck"
+        },
+        {
+          "frame": 96,
+          "pose": "tail_loosen"
+        },
+        {
+          "frame": 144,
+          "pose": "tail_lift"
+        }
+      ],
+      "interpolation": "ease_in_out"
+    }
+  ],
+  "camera_animation": {
+    "type": "static",
+    "start_frame": 0,
+    "end_frame": 192,
+    "direction": "none"
+  }
+}

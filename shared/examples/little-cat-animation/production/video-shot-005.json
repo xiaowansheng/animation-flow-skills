@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_005",
+  "shot_id": "shot_005",
+  "prompt": "Warm 2D cartoon low-angle wide shot. The orange cat pushes through ferns into a golden clearing and discovers a small blue bird perched on a low branch. Warm afternoon light floods the background; the camera pushes in gently as the cat approaches with curious, careful steps.",
+  "reference_assets": [
+    "asset_cat_001",
+    "asset_forest_001"
+  ],
+  "duration_frames": 96,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Cat parts ferns and walks into the clearing",
+    "Gentle push-in camera move",
+    "Stable character identity",
+    "Bird remains on the low branch"
+  ],
+  "capability_requirements": [
+    "image_reference",
+    "duration_up_to_120_frames",
+    "24fps",
+    "16:9"
+  ],
+  "result": {
+    "asset_id": "asset_video_shot_005",
+    "file_uri": "assets/video/shot-005.mp4",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "the small orange cat entering a clearing and discovering a small blue bird",
+    "action": "the cat parts ferns, steps into golden light and approaches a low branch carefully",
+    "environment": "golden sunlit clearing framed by ferns with a low branch and soft distant trees",
+    "composition": "low-angle wide shot, cat centered, ferns framing bottom corners",
+    "camera": "gentle push-in as the cat approaches",
+    "lighting": "warm afternoon sunlight flooding the clearing",
+    "style": "warm 2D cartoon",
+    "constraints": "stable cat identity, bird stays on low branch, curious careful movement",
+    "references": "asset_cat_001 and asset_forest_001"
+  }
+}

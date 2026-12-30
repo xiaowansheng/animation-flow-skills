@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "project_001",
+    "name": "Untitled Animation",
+    "description": "Describe the project in one sentence.",
+    "visual_style": "2D cartoon",
+    "fps": 24,
+    "duration_frames": 720,
+    "aspect_ratio": "16:9"
+  },
+  "assets": [],
+  "characters": [],
+  "scenes": [],
+  "shots": [],
+  "metadata": {}
+}

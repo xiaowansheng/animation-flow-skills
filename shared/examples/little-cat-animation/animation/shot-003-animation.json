@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_003",
+  "shot_id": "shot_003",
+  "fps": 24,
+  "duration_frames": 144,
+  "motions": [
+    {
+      "motion_id": "motion_003_1",
+      "character_id": "character_cat",
+      "action": "climb over roots and search the path",
+      "start_frame": 0,
+      "end_frame": 120,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "climbing_pose"
+        },
+        {
+          "frame": 24,
+          "pose": "left_paw_up"
+        },
+        {
+          "frame": 48,
+          "pose": "pull_up"
+        },
+        {
+          "frame": 72,
+          "pose": "right_paw_up"
+        },
+        {
+          "frame": 96,
+          "pose": "on_root"
+        },
+        {
+          "frame": 120,
+          "pose": "look_ahead"
+        }
+      ],
+      "interpolation": "smooth"
+    }
+  ],
+  "camera_animation": {
+    "type": "slow_crane_down",
+    "start_frame": 0,
+    "end_frame": 144,
+    "direction": "downward"
+  }
+}

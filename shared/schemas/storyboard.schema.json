@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animflow.dev/schemas/storyboard.schema.json",
+  "title": "Storyboard",
+  "description": "A structured sequence of timed shots derived from a script.",
+  "type": "object",
+  "required": [
+    "storyboard_id",
+    "aspect_ratio",
+    "shots"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0"
+    },
+    "storyboard_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "pattern": "^[0-9]+:[0-9]+$"
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_duration_frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id",
+          "scene_id",
+          "duration_frames",
+          "shot_type",
+          "camera_angle",
+          "visual_description",
+          "character_ids",
+          "environment_id",
+          "action"
+        ],
+        "properties": {
+          "shot_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scene_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration_frames": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "shot_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "camera_angle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "composition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visual_description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "character_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "environment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dialogue": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "null"
+            ],
+            "description": "Dialogue carried from the script, or null when silent."
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

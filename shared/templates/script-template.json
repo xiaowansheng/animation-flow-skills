@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "script_001",
+  "title": "Working title",
+  "fps": 24,
+  "dialogue_language": "en",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "location": "Location name",
+      "time_of_day": "Day",
+      "duration_frames": 192,
+      "purpose": "Narrative purpose of the scene.",
+      "action": "Visible action in present tense.",
+      "dialogue": [
+        {
+          "character_id": "character_001",
+          "text": "Dialogue line.",
+          "type": "dialogue"
+        }
+      ],
+      "sound_cues": [
+        "Ambient sound or music cue"
+      ]
+    }
+  ],
+  "metadata": {}
+}

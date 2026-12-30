@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "generation_id": "image_gen_cat_001",
+  "image_purpose": "character_turnaround",
+  "prompt": "Character turnaround model sheet of Little Cat: a small round orange cat with a white chest, green eyes and a small red scarf. Front, side and back views arranged left to right, consistent proportions, clean 2D cartoon style, soft flat shading and a plain warm neutral background.",
+  "negative_constraints": [
+    "Do not change the orange fur color",
+    "Do not remove the red scarf",
+    "Do not add extra limbs or accessories",
+    "No text or watermark"
+  ],
+  "aspect_ratio": "16:9",
+  "reference_assets": [],
+  "result": {
+    "asset_id": "asset_cat_001",
+    "file_uri": "assets/characters/character-cat.png",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "metadata": {
+    "character_id": "character_cat",
+    "character_profile": "characters/character-cat.json",
+    "prompt_standard": "nine_component"
+  },
+  "prompt_components": {
+    "subject": "Little Cat: a small round orange cat with a white chest, green eyes and a small red scarf",
+    "action": "standing neutral pose shown in front, side and back views",
+    "environment": "plain warm neutral model-sheet background",
+    "composition": "three full-body views arranged left to right with consistent proportions",
+    "camera": "orthographic-style character turnaround views at eye level",
+    "lighting": "soft even studio lighting",
+    "style": "clean 2D cartoon with soft flat shading",
+    "constraints": "preserve orange fur, white chest, green eyes, red scarf and small round proportions; no extra limbs, text or watermark",
+    "references": "character_cat profile and identity constraints"
+  }
+}

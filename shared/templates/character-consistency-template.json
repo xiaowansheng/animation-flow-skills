@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "character_001",
+  "identity_constraints": {
+    "body_shape": "body shape descriptor",
+    "eye_color": "eye color",
+    "accessories": [
+      "key accessory"
+    ]
+  },
+  "consistency_checks": [
+    {
+      "attribute": "body_shape",
+      "expected": "body shape descriptor",
+      "priority": "high"
+    }
+  ],
+  "generation_constraints": [
+    "Preserve the character's core identity.",
+    "Do not change the defining color palette."
+  ],
+  "metadata": {}
+}

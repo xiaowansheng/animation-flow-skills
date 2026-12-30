@@ -1,0 +1,117 @@
+{
+  "project_id": "project_001",
+  "title": "The Little Cat",
+  "runtime_seconds": 30,
+  "fps": 24,
+  "duration_frames": 720,
+  "aspect_ratio": "16:9",
+  "steps": [
+    {
+      "step": 1,
+      "skill": "idea-development",
+      "output": "creative/idea.json",
+      "schema": "idea.schema.json",
+      "primary_id": "idea_001"
+    },
+    {
+      "step": 2,
+      "skill": "story-writing",
+      "output": "creative/story.json",
+      "schema": "story.schema.json",
+      "primary_id": "story_001"
+    },
+    {
+      "step": 3,
+      "skill": "script-writing",
+      "output": "creative/script.json",
+      "schema": "script.schema.json",
+      "primary_id": "script_001"
+    },
+    {
+      "step": 4,
+      "skill": "storyboard-generation",
+      "output": "storyboard/storyboard.json",
+      "schema": "storyboard.schema.json",
+      "primary_id": "storyboard_001"
+    },
+    {
+      "step": 5,
+      "skill": "shot-planning",
+      "outputs": [
+        "storyboard/shots/shot-001.json",
+        "storyboard/shots/shot-002.json",
+        "storyboard/shots/shot-003.json",
+        "storyboard/shots/shot-004.json",
+        "storyboard/shots/shot-005.json",
+        "storyboard/shots/shot-006.json"
+      ],
+      "schema": "shot.schema.json"
+    },
+    {
+      "step": 6,
+      "skill": "character-design",
+      "output": "characters/character-cat.json",
+      "schema": "character.schema.json",
+      "primary_id": "character_cat"
+    },
+    {
+      "step": 7,
+      "skill": "character-consistency",
+      "output": "characters/character-consistency.json",
+      "schema": "character-consistency.schema.json",
+      "primary_id": "character_cat"
+    },
+    {
+      "step": 8,
+      "skill": "scene-design",
+      "output": "scenes/forest.json",
+      "schema": "scene.schema.json",
+      "primary_id": "forest_001"
+    },
+    {
+      "step": 9,
+      "skill": "image-generation",
+      "outputs": [
+        "production/image-cat-turnaround.json",
+        "production/image-forest-background.json"
+      ],
+      "schema": "image-generation.schema.json"
+    },
+    {
+      "step": 10,
+      "skill": "animation-planning",
+      "outputs": [
+        "animation/animation-plan.json",
+        "animation/shot-002-animation.json",
+        "animation/shot-003-animation.json",
+        "animation/shot-004-animation.json",
+        "animation/shot-005-animation.json",
+        "animation/shot-006-animation.json"
+      ],
+      "schema": "animation.schema.json"
+    },
+    {
+      "step": 11,
+      "skill": "video-generation",
+      "outputs": [
+        "production/video-shot-001.json",
+        "production/video-shot-002.json",
+        "production/video-shot-003.json",
+        "production/video-shot-004.json",
+        "production/video-shot-005.json",
+        "production/video-shot-006.json"
+      ],
+      "schema": "video-generation.schema.json"
+    },
+    {
+      "step": 12,
+      "skill": "video-review-and-export",
+      "output": "review/review-report.json",
+      "schema": "review.schema.json",
+      "primary_id": "review_final_001"
+    }
+  ],
+  "master_plan": "master/production-plan.json",
+  "master_report": "master/production-report.json",
+  "quality_report_schema": "quality-report.schema.json"
+}

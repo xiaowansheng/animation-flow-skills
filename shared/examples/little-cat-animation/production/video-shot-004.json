@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_004",
+  "shot_id": "shot_004",
+  "prompt": "Warm 2D cartoon medium static shot at eye level. A twig snaps; the small orange cat spins and curls up with its tail close. A soft two-note chirp drifts through the trees and the cat perks its ears toward a faint warm glimmer in the dark hollow. The cat asks, 'Hello? Is someone there?'",
+  "reference_assets": [
+    "asset_cat_001",
+    "asset_forest_001"
+  ],
+  "duration_frames": 192,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Sharp startle reaction to the twig snap",
+    "Curl into a low pose then ear perk and head turn",
+    "Tail tucks then lifts with hope",
+    "Stable character identity"
+  ],
+  "capability_requirements": [
+    "image_reference",
+    "duration_up_to_192_frames",
+    "24fps",
+    "16:9"
+  ],
+  "result": {
+    "asset_id": "asset_video_shot_004",
+    "file_uri": "assets/video/shot-004.mp4",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "the small orange cat reacting to a noise in the forest",
+    "action": "twig snap startles the cat; it spins, curls up, then perks ears toward a distant chirp and calls out",
+    "environment": "dim forest hollow with dark ferns and a faint warm glimmer far behind",
+    "composition": "medium eye-level static shot, cat in left third, dark hollow on right",
+    "camera": "static locked-off camera to let the reaction read",
+    "lighting": "muted cool forest light with a faint warm glimmer",
+    "style": "warm 2D cartoon",
+    "constraints": "stable identity, sharp startle followed by hopeful ear perk, subtle lip movement, no invented characters",
+    "references": "asset_cat_001 and asset_forest_001"
+  }
+}

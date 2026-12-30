@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task_001",
+  "skill_name": "character-design",
+  "skill_version": "1.0.0",
+  "status": "completed",
+  "inputs": {
+    "character_description": "A small orange cat with a white chest and a small red scarf.",
+    "personality": [
+      "Curious",
+      "Friendly",
+      "Brave"
+    ],
+    "visual_style": "2D cartoon",
+    "species": "Cat"
+  },
+  "outputs": {
+    "character_profile": {
+      "character_id": "character_cat",
+      "name": "Little Cat"
+    }
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  }
+}

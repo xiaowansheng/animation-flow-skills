@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_005",
+  "shot_id": "shot_005",
+  "fps": 24,
+  "duration_frames": 96,
+  "motions": [
+    {
+      "motion_id": "motion_005_1",
+      "character_id": "character_cat",
+      "action": "push through ferns and approach the bird",
+      "start_frame": 0,
+      "end_frame": 84,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "at_ferns"
+        },
+        {
+          "frame": 24,
+          "pose": "part_ferns"
+        },
+        {
+          "frame": 48,
+          "pose": "step_into_clearing"
+        },
+        {
+          "frame": 72,
+          "pose": "gentle_approach"
+        },
+        {
+          "frame": 84,
+          "pose": "pause_near_branch"
+        }
+      ],
+      "interpolation": "smooth"
+    }
+  ],
+  "camera_animation": {
+    "type": "push_in",
+    "start_frame": 0,
+    "end_frame": 96,
+    "direction": "inward"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "plan_001",
+  "project_id": "project_001",
+  "objective": "Create a 30-second 2D animation about a little cat searching for a friend in a forest.",
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "skill": "idea-development",
+      "purpose": "Develop the animation concept",
+      "inputs": {
+        "user_idea": "A little cat searches for a friend in a forest.",
+        "duration_seconds": 30,
+        "visual_style": "2D cartoon",
+        "target_audience": "Children"
+      },
+      "outputs": [
+        "idea"
+      ],
+      "dependencies": [],
+      "approval_required": false,
+      "approval_level": "P0",
+      "parallel_group": "g1"
+    },
+    {
+      "task_id": "task_002",
+      "skill": "story-writing",
+      "purpose": "Write the three-act story with frame durations",
+      "inputs": {
+        "idea": "task_001.idea",
+        "duration_seconds": 30,
+        "fps": 24
+      },
+      "outputs": [
+        "story"
+      ],
+      "dependencies": [
+        "task_001"
+      ],
+      "approval_required": true,
+      "approval_level": "P0",
+      "parallel_group": "g2"
+    },
+    {
+      "task_id": "task_003",
+      "skill": "script-writing",
+      "purpose": "Write the scene-by-scene script",
+      "inputs": {
+        "story": "task_002.story",
+        "duration_frames": 720,
+        "fps": 24,
+        "dialogue_language": "en"
+      },
+      "outputs": [
+        "script"
+      ],
+      "dependencies": [
+        "task_002"
+      ],
+      "approval_required": true,
+      "approval_level": "P0",
+      "parallel_group": "g3"
+    },
+    {
+      "task_id": "task_004",
+      "skill": "storyboard-generation",
+      "purpose": "Create the six-shot storyboard",
+      "inputs": {
+        "script": "task_003.script",
+        "aspect_ratio": "16:9",
+        "fps": 24
+      },
+      "outputs": [
+        "storyboard"
+      ],
+      "dependencies": [
+        "task_003"
+      ],
+      "approval_required": true,
+      "approval_level": "P2",
+      "parallel_group": "g4"
+    },
+    {
+      "task_id": "task_005",
+      "skill": "shot-planning",
+      "purpose": "Plan camera, composition and continuity for every shot",
+      "inputs": {
+        "storyboard": "task_004.storyboard"
+      },
+      "outputs": [
+        "shot_plan"
+      ],
+      "dependencies": [
+        "task_004"
+      ],
+      "approval_required": true,
+      "approval_level": "P2",
+      "parallel_group": "g5"
+    },
+    {
+      "task_id": "task_006",
+      "skill": "character-design",
+      "purpose": "Design Little Cat profile",
+      "inputs": {
+        "character_description": "A small orange cat with a white chest and a small red scarf.",
+        "story_context": "task_002.story",
+        "visual_style": "2D cartoon",
+        "species": "Cat"
+      },
+      "outputs": [
+        "character_profile"
+      ],
+      "dependencies": [
+        "task_002"
+      ],
+      "approval_required": true,
+      "approval_level": "P1",
+      "parallel_group": "visual"
+    },
+    {
+      "task_id": "task_007",
+      "skill": "scene-design",
+      "purpose": "Design Enchanted Forest environment",
+      "inputs": {
+        "scene_description": "An enchanted forest where a small cat searches for a friend.",
+        "story_context": "task_002.story",
+        "visual_style": "2D cartoon",
+        "time_of_day": "day",
+        "environment_type": "forest",
+        "aspect_ratio": "16:9"
+      },
+      "outputs": [
+        "scene_profile"
+      ],
+      "dependencies": [
+        "task_002"
+      ],
+      "approval_required": true,
+      "approval_level": "P1",
+      "parallel_group": "visual"
+    },
+    {
+      "task_id": "task_008",
+      "skill": "character-consistency",
+      "purpose": "Extract identity anchors and constraints for Little Cat",
+      "inputs": {
+        "character_profile": "task_006.character_profile",
+        "target_shot": "shot_001"
+      },
+      "outputs": [
+        "consistency_constraints"
+      ],
+      "dependencies": [
+        "task_006"
+      ],
+      "approval_required": false,
+      "approval_level": "P1",
+      "parallel_group": "post_visual"
+    },
+    {
+      "task_id": "task_009",
+      "skill": "image-generation",
+      "purpose": "Generate character turnaround and forest background references",
+      "inputs": {
+        "character_profile": "task_006.character_profile",
+        "scene_profile": "task_007.scene_profile",
+        "character_constraints": "task_008.consistency_constraints"
+      },
+      "outputs": [
+        "image_generation"
+      ],
+      "dependencies": [
+        "task_006",
+        "task_007",
+        "task_008"
+      ],
+      "approval_required": false,
+      "approval_level": "P1",
+      "parallel_group": "post_visual"
+    },
+    {
+      "task_id": "task_010",
+      "skill": "animation-planning",
+      "purpose": "Plan frame-accurate motion and camera animation for all shots",
+      "inputs": {
+        "storyboard": "task_004.storyboard",
+        "shot_plan": "task_005.shot_plan",
+        "character_profiles": "task_006.character_profile",
+        "scene_design": "task_007.scene_profile",
+        "fps": 24
+      },
+      "outputs": [
+        "animation_plan"
+      ],
+      "dependencies": [
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007"
+      ],
+      "approval_required": false,
+      "approval_level": "P2",
+      "parallel_group": "post_visual"
+    },
+    {
+      "task_id": "task_011",
+      "skill": "video-generation",
+      "purpose": "Generate video briefs and clips for the six shots",
+      "inputs": {
+        "shot_plan": "task_005.shot_plan",
+        "animation_plan": "task_010.animation_plan",
+        "character_references": "task_009.image_generation",
+        "scene_references": "task_009.image_generation"
+      },
+      "outputs": [
+        "video_generation"
+      ],
+      "dependencies": [
+        "task_005",
+        "task_009",
+        "task_010"
+      ],
+      "approval_required": false,
+      "approval_level": "P2",
+      "parallel_group": "video"
+    },
+    {
+      "task_id": "task_012",
+      "skill": "video-review-and-export",
+      "purpose": "Review final film and define export configuration",
+      "inputs": {
+        "video_assets": "task_011.video_generation"
+      },
+      "outputs": [
+        "review_report"
+      ],
+      "dependencies": [
+        "task_011"
+      ],
+      "approval_required": true,
+      "approval_level": "P3",
+      "parallel_group": "review"
+    }
+  ],
+  "parallel_groups": [
+    [
+      "task_001"
+    ],
+    [
+      "task_002"
+    ],
+    [
+      "task_003"
+    ],
+    [
+      "task_004"
+    ],
+    [
+      "task_005"
+    ],
+    [
+      "task_006",
+      "task_007"
+    ],
+    [
+      "task_008",
+      "task_010"
+    ],
+    [
+      "task_009"
+    ],
+    [
+      "task_011"
+    ],
+    [
+      "task_012"
+    ]
+  ],
+  "approval_gates": [
+    {
+      "gate": "P0",
+      "skills": [
+        "story-writing",
+        "script-writing"
+      ],
+      "required": true
+    },
+    {
+      "gate": "P1",
+      "skills": [
+        "character-design",
+        "scene-design"
+      ],
+      "required": true
+    },
+    {
+      "gate": "P2",
+      "skills": [
+        "storyboard-generation",
+        "shot-planning"
+      ],
+      "required": true
+    },
+    {
+      "gate": "P3",
+      "skills": [
+        "video-review-and-export"
+      ],
+      "required": true
+    }
+  ],
+  "metadata": {
+    "source": "shared/examples/little-cat-animation",
+    "runtime_seconds": 30,
+    "fps": 24,
+    "aspect_ratio": "16:9"
+  }
+}

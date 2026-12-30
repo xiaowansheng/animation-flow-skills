@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "project_001",
+    "name": "The Little Cat",
+    "description": "A 30-second 2D cartoon about a little cat searching for a friend in an enchanted forest.",
+    "visual_style": "2D cartoon",
+    "fps": 24,
+    "duration_frames": 720,
+    "aspect_ratio": "16:9"
+  },
+  "assets": [
+    {
+      "asset_id": "asset_cat_001",
+      "asset_type": "character_design",
+      "name": "Little Cat turnaround",
+      "file_uri": "assets/characters/character-cat.png",
+      "mime_type": "image/png",
+      "version": 1,
+      "source_skill": "image-generation",
+      "source_task_id": "task_009"
+    },
+    {
+      "asset_id": "asset_forest_001",
+      "asset_type": "scene_background",
+      "name": "Enchanted Forest background",
+      "file_uri": "assets/scenes/forest.png",
+      "mime_type": "image/png",
+      "version": 1,
+      "source_skill": "image-generation",
+      "source_task_id": "task_009"
+    },
+    {
+      "asset_id": "asset_video_shot_001",
+      "asset_type": "video",
+      "name": "Shot 001 video",
+      "file_uri": "assets/video/shot-001.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_001",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_video_shot_002",
+      "asset_type": "video",
+      "name": "Shot 002 video",
+      "file_uri": "assets/video/shot-002.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_002",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_video_shot_003",
+      "asset_type": "video",
+      "name": "Shot 003 video",
+      "file_uri": "assets/video/shot-003.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_003",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_video_shot_004",
+      "asset_type": "video",
+      "name": "Shot 004 video",
+      "file_uri": "assets/video/shot-004.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_004",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_video_shot_005",
+      "asset_type": "video",
+      "name": "Shot 005 video",
+      "file_uri": "assets/video/shot-005.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_005",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_video_shot_006",
+      "asset_type": "video",
+      "name": "Shot 006 video",
+      "file_uri": "assets/video/shot-006.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-generation",
+      "shot_id": "shot_006",
+      "source_task_id": "task_011"
+    },
+    {
+      "asset_id": "asset_final_film_001",
+      "asset_type": "final_video",
+      "name": "The Little Cat final film",
+      "file_uri": "assets/final/the-little-cat.mp4",
+      "mime_type": "video/mp4",
+      "version": 1,
+      "source_skill": "video-review-and-export",
+      "source_task_id": "task_012"
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "character_cat",
+      "name": "Little Cat",
+      "file_uri": "characters/character-cat.json"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "forest_001",
+      "name": "Enchanted Forest",
+      "file_uri": "scenes/forest.json"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "scene_id": "scene_001",
+      "duration_frames": 96,
+      "file_uri": "storyboard/shots/shot-001.json"
+    },
+    {
+      "shot_id": "shot_002",
+      "scene_id": "scene_001",
+      "duration_frames": 96,
+      "file_uri": "storyboard/shots/shot-002.json"
+    },
+    {
+      "shot_id": "shot_003",
+      "scene_id": "scene_002",
+      "duration_frames": 144,
+      "file_uri": "storyboard/shots/shot-003.json"
+    },
+    {
+      "shot_id": "shot_004",
+      "scene_id": "scene_002",
+      "duration_frames": 192,
+      "file_uri": "storyboard/shots/shot-004.json"
+    },
+    {
+      "shot_id": "shot_005",
+      "scene_id": "scene_003",
+      "duration_frames": 96,
+      "file_uri": "storyboard/shots/shot-005.json"
+    },
+    {
+      "shot_id": "shot_006",
+      "scene_id": "scene_003",
+      "duration_frames": 96,
+      "file_uri": "storyboard/shots/shot-006.json"
+    }
+  ],
+  "metadata": {
+    "aspect_ratio": "16:9",
+    "runtime_seconds": 30,
+    "source_design": "docs/design.md"
+  }
+}

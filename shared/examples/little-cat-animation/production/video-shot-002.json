@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_002",
+  "shot_id": "shot_002",
+  "prompt": "Warm 2D cartoon medium shot at the forest edge. The small orange cat stops, looks back over its shoulder and discovers the path home has vanished into dense trees. Slow push-in at eye level, soft daylight, worried then hopeful expression. The cat asks, 'Where is everyone?'",
+  "reference_assets": [
+    "asset_cat_001",
+    "asset_forest_001"
+  ],
+  "duration_frames": 96,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Cat stops from a walk and turns head and shoulders to look back",
+    "Subtle mouth movement for the line",
+    "Slow push-in ending on the cat's face",
+    "Stable character identity"
+  ],
+  "capability_requirements": [
+    "image_reference",
+    "duration_up_to_120_frames",
+    "24fps",
+    "16:9"
+  ],
+  "result": {
+    "asset_id": "asset_video_shot_002",
+    "file_uri": "assets/video/shot-002.mp4",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "the small orange cat with white chest and red scarf",
+    "action": "stops, looks back over the shoulder and speaks as the path vanishes",
+    "environment": "forest edge framed by two dark tree trunks and dense trees behind",
+    "composition": "medium eye-level shot, cat centered low between framing trunks",
+    "camera": "slow push-in toward the cat's face",
+    "lighting": "soft daylight filtering through trees",
+    "style": "warm 2D cartoon",
+    "constraints": "stable identity, subtle speech mouth motion, worried then hopeful expression",
+    "references": "asset_cat_001 and asset_forest_001 plus shot_001 continuity"
+  }
+}

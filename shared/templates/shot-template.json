@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_001",
+  "duration_frames": 96,
+  "narrative_purpose": "Why this shot exists in the sequence.",
+  "camera_plan": {
+    "shot_type": "wide_shot",
+    "angle": "eye_level",
+    "movement": "slow_pan",
+    "movement_direction": "left_to_right",
+    "focus_target": "character_001"
+  },
+  "composition": {
+    "subject_position": "left_center",
+    "foreground": "Foreground layer",
+    "midground": "Midground layer with subject",
+    "background": "Background layer"
+  },
+  "continuity": {
+    "previous_shot": null,
+    "next_shot": null
+  },
+  "generation_description": "Model-independent visual generation description.",
+  "metadata": {}
+}

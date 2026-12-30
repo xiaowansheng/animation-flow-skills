@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "status": "failed",
+  "error": {
+    "code": "MISSING_CONTEXT",
+    "message": "Character profile is missing.",
+    "details": [
+      "character_id is required."
+    ],
+    "recoverable": true
+  }
+}

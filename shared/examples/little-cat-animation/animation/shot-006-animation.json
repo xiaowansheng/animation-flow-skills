@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "animation_id": "animation_006",
+  "shot_id": "shot_006",
+  "fps": 24,
+  "duration_frames": 96,
+  "motions": [
+    {
+      "motion_id": "motion_006_1",
+      "character_id": "character_cat",
+      "action": "free the bird and begin a friendly trot",
+      "start_frame": 0,
+      "end_frame": 96,
+      "keyframes": [
+        {
+          "frame": 0,
+          "pose": "reach_leaf"
+        },
+        {
+          "frame": 24,
+          "pose": "pull_leaf"
+        },
+        {
+          "frame": 48,
+          "pose": "bird_lands_on_head"
+        },
+        {
+          "frame": 60,
+          "pose": "happy_pause"
+        },
+        {
+          "frame": 84,
+          "pose": "trot_left"
+        },
+        {
+          "frame": 96,
+          "pose": "trot_right"
+        }
+      ],
+      "interpolation": "smooth"
+    }
+  ],
+  "camera_animation": {
+    "type": "slow_pull_out",
+    "start_frame": 0,
+    "end_frame": 96,
+    "direction": "outward"
+  }
+}

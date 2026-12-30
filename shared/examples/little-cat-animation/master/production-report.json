@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "report_2026_001",
+  "plan_id": "plan_001",
+  "project_id": "project_001",
+  "status": "completed",
+  "summary": "Completed the 30-second Little Cat 2D animation pipeline: 12 specialized tasks passed schema and quality checks; final review ready for export.",
+  "task_results": [
+    {
+      "task_id": "task_001",
+      "skill": "idea-development",
+      "status": "completed",
+      "outputs": {
+        "idea": "idea_001"
+      },
+      "output_paths": [
+        "creative/idea.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_001",
+        "skill_name": "idea-development",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "structure_completeness",
+            "status": "passed"
+          },
+          {
+            "name": "duration_fit",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_002",
+      "skill": "story-writing",
+      "status": "completed",
+      "outputs": {
+        "story": "story_001"
+      },
+      "output_paths": [
+        "creative/story.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_002",
+        "skill_name": "story-writing",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "narrative_structure",
+            "status": "passed"
+          },
+          {
+            "name": "frame_duration_sum",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_003",
+      "skill": "script-writing",
+      "status": "completed",
+      "outputs": {
+        "script": "script_001"
+      },
+      "output_paths": [
+        "creative/script.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_003",
+        "skill_name": "script-writing",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "scene_coverage",
+            "status": "passed"
+          },
+          {
+            "name": "frame_sum",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_004",
+      "skill": "storyboard-generation",
+      "status": "completed",
+      "outputs": {
+        "storyboard": "storyboard_001"
+      },
+      "output_paths": [
+        "storyboard/storyboard.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_004",
+        "skill_name": "storyboard-generation",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "shot_coverage",
+            "status": "passed"
+          },
+          {
+            "name": "frame_sum",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_005",
+      "skill": "shot-planning",
+      "status": "completed",
+      "outputs": {
+        "shot_plan": [
+          "shot_001",
+          "shot_002",
+          "shot_003",
+          "shot_004",
+          "shot_005",
+          "shot_006"
+        ]
+      },
+      "output_paths": [
+        "storyboard/shots/shot-001.json",
+        "storyboard/shots/shot-002.json",
+        "storyboard/shots/shot-003.json",
+        "storyboard/shots/shot-004.json",
+        "storyboard/shots/shot-005.json",
+        "storyboard/shots/shot-006.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_005",
+        "skill_name": "shot-planning",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "camera_motivation",
+            "status": "passed"
+          },
+          {
+            "name": "continuity",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_006",
+      "skill": "character-design",
+      "status": "completed",
+      "outputs": {
+        "character_profile": "character_cat"
+      },
+      "output_paths": [
+        "characters/character-cat.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_006",
+        "skill_name": "character-design",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "appearance_completeness",
+            "status": "passed"
+          },
+          {
+            "name": "color_consistency",
+            "status": "passed"
+          },
+          {
+            "name": "style_compliance",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_007",
+      "skill": "scene-design",
+      "status": "completed",
+      "outputs": {
+        "scene_profile": "forest_001"
+      },
+      "output_paths": [
+        "scenes/forest.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_007",
+        "skill_name": "scene-design",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "spatial_layout",
+            "status": "passed"
+          },
+          {
+            "name": "palette_continuity",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_008",
+      "skill": "character-consistency",
+      "status": "completed",
+      "outputs": {
+        "consistency_constraints": "character_cat"
+      },
+      "output_paths": [
+        "characters/character-consistency.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_008",
+        "skill_name": "character-consistency",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "identity_anchors",
+            "status": "passed"
+          },
+          {
+            "name": "constraint_coverage",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_009",
+      "skill": "image-generation",
+      "status": "completed",
+      "outputs": {
+        "image_generation": [
+          "asset_cat_001",
+          "asset_forest_001"
+        ]
+      },
+      "output_paths": [
+        "production/image-cat-turnaround.json",
+        "production/image-forest-background.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_009",
+        "skill_name": "image-generation",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "prompt_components",
+            "status": "passed"
+          },
+          {
+            "name": "identity_compliance",
+            "status": "passed"
+          },
+          {
+            "name": "asset_valid",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_010",
+      "skill": "animation-planning",
+      "status": "completed",
+      "outputs": {
+        "animation_plan": [
+          "animation_001",
+          "animation_002",
+          "animation_003",
+          "animation_004",
+          "animation_005",
+          "animation_006"
+        ]
+      },
+      "output_paths": [
+        "animation/animation-plan.json",
+        "animation/shot-002-animation.json",
+        "animation/shot-003-animation.json",
+        "animation/shot-004-animation.json",
+        "animation/shot-005-animation.json",
+        "animation/shot-006-animation.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_010",
+        "skill_name": "animation-planning",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "frame_bounds",
+            "status": "passed"
+          },
+          {
+            "name": "keyframe_order",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_011",
+      "skill": "video-generation",
+      "status": "completed",
+      "outputs": {
+        "video_generation": [
+          "asset_video_shot_001",
+          "asset_video_shot_002",
+          "asset_video_shot_003",
+          "asset_video_shot_004",
+          "asset_video_shot_005",
+          "asset_video_shot_006"
+        ]
+      },
+      "output_paths": [
+        "production/video-shot-001.json",
+        "production/video-shot-002.json",
+        "production/video-shot-003.json",
+        "production/video-shot-004.json",
+        "production/video-shot-005.json",
+        "production/video-shot-006.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_011",
+        "skill_name": "video-generation",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "motion_adherence",
+            "status": "passed"
+          },
+          {
+            "name": "parameter_match",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_012",
+      "skill": "video-review-and-export",
+      "status": "completed",
+      "outputs": {
+        "review_report": "review_final_001"
+      },
+      "output_paths": [
+        "review/review-report.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_012",
+        "skill_name": "video-review-and-export",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "technical_check",
+            "status": "passed"
+          },
+          {
+            "name": "visual_consistency",
+            "status": "passed"
+          },
+          {
+            "name": "export_config",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    }
+  ],
+  "quality_summary": {
+    "passed": true,
+    "status": "passed",
+    "issue_count": 0,
+    "report_count": 12,
+    "blocking_issues": 0,
+    "details": "All 12 task quality reports passed; frame totals 720 @ 24 fps; IDs consistent across skills."
+  },
+  "approvals": [
+    {
+      "gate": "P0",
+      "status": "approved",
+      "approved_by": "user",
+      "notes": "Story and script direction approved."
+    },
+    {
+      "gate": "P1",
+      "status": "approved",
+      "approved_by": "user",
+      "notes": "Character and visual style approved."
+    },
+    {
+      "gate": "P2",
+      "status": "approved",
+      "approved_by": "user",
+      "notes": "Storyboard and shot plan approved."
+    },
+    {
+      "gate": "P3",
+      "status": "approved",
+      "approved_by": "user",
+      "notes": "Final video review and export approved."
+    }
+  ],
+  "remaining_items": [],
+  "metadata": {
+    "runtime_seconds": 30,
+    "fps": 24,
+    "duration_frames": 720,
+    "aspect_ratio": "16:9",
+    "shot_count": 6
+  }
+}

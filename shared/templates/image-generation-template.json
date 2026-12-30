@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "generation_id": "image_gen_001",
+  "image_purpose": "character_design",
+  "prompt": "Model-independent visual description of the desired image.",
+  "prompt_components": {
+    "subject": "Subject",
+    "action": "Pose or action",
+    "environment": "Environment",
+    "composition": "Composition and framing",
+    "camera": "Camera angle and lens feel",
+    "lighting": "Lighting direction and mood",
+    "style": "Visual style",
+    "constraints": "Identity and layout constraints",
+    "references": "Reference asset IDs"
+  },
+  "negative_constraints": [
+    "Do not change the character's defining features."
+  ],
+  "aspect_ratio": "1:1",
+  "reference_assets": [],
+  "result": {
+    "asset_id": "asset_001",
+    "file_uri": "assets/asset_001.png",
+    "status": "pending"
+  },
+  "quality_check": {
+    "passed": false,
+    "issues": [
+      {
+        "description": "Awaiting generation result."
+      }
+    ]
+  },
+  "metadata": {}
+}

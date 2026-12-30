@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene_env_001",
+  "name": "Scene name",
+  "environment_type": "forest",
+  "time_of_day": "day",
+  "visual_style": "Visual style",
+  "atmosphere": "Mood and atmosphere",
+  "layout": {
+    "foreground": [
+      "Foreground element"
+    ],
+    "midground": [
+      "Midground element",
+      "Character path"
+    ],
+    "background": [
+      "Background element"
+    ]
+  },
+  "lighting": {
+    "type": "soft_daylight",
+    "direction": "top_left"
+  },
+  "color_palette": [
+    "#83B96C",
+    "#B9D99B",
+    "#E9D9A6"
+  ],
+  "character_placement": [
+    "center_path"
+  ],
+  "reference_assets": [],
+  "metadata": {}
+}

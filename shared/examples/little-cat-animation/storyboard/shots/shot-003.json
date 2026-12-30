@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_003",
+  "duration_frames": 144,
+  "narrative_purpose": "Show the forest growing deeper and the cat bravely pushing forward.",
+  "camera_plan": {
+    "shot_type": "wide_shot",
+    "angle": "high_angle",
+    "movement": "slow_crane_down",
+    "movement_direction": "downward",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "lower_center",
+    "foreground": "twisting roots and a dark hollow",
+    "midground": "cat climbing over roots",
+    "background": "deep forest path fading into shadow"
+  },
+  "continuity": {
+    "previous_shot": "shot_002",
+    "next_shot": "shot_004"
+  },
+  "generation_description": "A warm 2D cartoon high-angle wide shot of the small orange cat climbing over twisting roots in a shadowy forest. Long shadows stretch across the path while the camera cranes down gently to emphasize how small the cat is beneath the tall trees. Soft filtered daylight and a deep green background."
+}

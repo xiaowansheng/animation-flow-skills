@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_001",
+  "shot_id": "shot_001",
+  "prompt": "Model-independent description of shot content, subject motion and camera.",
+  "prompt_components": {
+    "subject": "Subject",
+    "action": "Action progression",
+    "environment": "Environment",
+    "composition": "Composition",
+    "camera": "Camera movement",
+    "lighting": "Lighting",
+    "style": "Visual style",
+    "constraints": "Identity and motion constraints",
+    "references": "Reference asset IDs"
+  },
+  "reference_assets": [
+    "asset_character_001",
+    "asset_scene_001"
+  ],
+  "duration_frames": 96,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Natural subject motion",
+    "Stable character appearance",
+    "Smooth camera movement"
+  ],
+  "result": {
+    "asset_id": "video_001",
+    "file_uri": "assets/shot_001.mp4",
+    "status": "pending"
+  },
+  "metadata": {}
+}

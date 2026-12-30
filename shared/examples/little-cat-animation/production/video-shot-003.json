@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_003",
+  "shot_id": "shot_003",
+  "prompt": "Warm 2D cartoon high-angle wide shot of the small orange cat climbing over twisting roots in a shadowy forest. Long shadows stretch across the path and the camera cranes down gently, emphasizing how small the cat is among tall trees. Soft filtered daylight, deep green background, determined movement.",
+  "reference_assets": [
+    "asset_cat_001",
+    "asset_forest_001"
+  ],
+  "duration_frames": 144,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Cat climbs over roots with alternating paws",
+    "Subtle shadow drift with the breeze",
+    "Slow crane-down camera move",
+    "Stable character identity"
+  ],
+  "capability_requirements": [
+    "image_reference",
+    "duration_up_to_192_frames",
+    "24fps",
+    "16:9"
+  ],
+  "result": {
+    "asset_id": "asset_video_shot_003",
+    "file_uri": "assets/video/shot-003.mp4",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "the small orange cat climbing over twisting roots",
+    "action": "climbs roots with alternating paws and searches the shadowy path",
+    "environment": "deep shadowy forest with twisting roots, long shadows and a dark hollow",
+    "composition": "high-angle wide shot, cat small at lower center, roots leading diagonally",
+    "camera": "slow crane-down emphasizing the cat's small scale",
+    "lighting": "soft filtered daylight with deep green shadows",
+    "style": "warm 2D cartoon",
+    "constraints": "stable identity, readable climbing motion, no camera collision with subject",
+    "references": "asset_cat_001 and asset_forest_001"
+  }
+}

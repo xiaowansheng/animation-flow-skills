@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_002",
+  "duration_frames": 96,
+  "narrative_purpose": "Reveal that the cat has lost the way home and start the search.",
+  "camera_plan": {
+    "shot_type": "medium_shot",
+    "angle": "eye_level",
+    "movement": "slow_push_in",
+    "movement_direction": "inward",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "center_low",
+    "foreground": "two dark tree trunks framing the edges",
+    "midground": "cat looking back over its shoulder",
+    "background": "the vanished path lost among dense trees"
+  },
+  "continuity": {
+    "previous_shot": "shot_001",
+    "next_shot": "shot_003"
+  },
+  "generation_description": "A warm 2D cartoon medium shot of the small orange cat stopping at the forest edge and looking back over its shoulder, framed by two old tree trunks. The path behind has disappeared into dense trees. At eye level the camera pushes in slowly as the cat calls out, worried but hopeful."
+}

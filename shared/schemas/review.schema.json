@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animflow.dev/schemas/review.schema.json",
+  "title": "Video Review and Export Report",
+  "description": "Technical and visual review of a generated video asset plus export settings.",
+  "type": "object",
+  "required": [
+    "review_id",
+    "asset_id",
+    "technical_check",
+    "visual_check",
+    "issues",
+    "export"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0"
+    },
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "technical_check": {
+      "type": "object",
+      "required": [
+        "file_valid",
+        "resolution",
+        "fps",
+        "duration_frames"
+      ],
+      "properties": {
+        "file_valid": {
+          "type": "boolean"
+        },
+        "resolution": {
+          "type": "string",
+          "pattern": "^[0-9]+x[0-9]+$"
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "duration_frames": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "visual_check": {
+      "type": "object",
+      "required": [
+        "character_consistency",
+        "scene_consistency",
+        "motion_quality",
+        "composition"
+      ],
+      "properties": {
+        "character_consistency": {
+          "type": "string",
+          "enum": [
+            "passed",
+            "needs_review",
+            "failed"
+          ]
+        },
+        "scene_consistency": {
+          "type": "string",
+          "enum": [
+            "passed",
+            "needs_review",
+            "failed"
+          ]
+        },
+        "motion_quality": {
+          "type": "string",
+          "enum": [
+            "passed",
+            "needs_review",
+            "failed"
+          ]
+        },
+        "composition": {
+          "type": "string",
+          "enum": [
+            "passed",
+            "needs_review",
+            "failed"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "description"
+        ],
+        "properties": {
+          "severity": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggestion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recommendation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "export": {
+      "type": "object",
+      "required": [
+        "format",
+        "resolution",
+        "fps",
+        "status"
+      ],
+      "properties": {
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolution": {
+          "type": "string",
+          "pattern": "^[0-9]+x[0-9]+$"
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "ready_for_export",
+            "needs_review",
+            "blocked"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

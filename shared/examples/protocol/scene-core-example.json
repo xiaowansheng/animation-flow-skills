@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene_001",
+  "name": "Forest",
+  "environment_type": "forest",
+  "visual_style": "2d_cartoon",
+  "layout": {
+    "foreground": [
+      "grass",
+      "flowers"
+    ],
+    "midground": [
+      "trees",
+      "walking_path"
+    ],
+    "background": [
+      "distant_trees",
+      "sky"
+    ]
+  },
+  "reference_assets": [
+    "asset_forest_001"
+  ],
+  "metadata": {}
+}

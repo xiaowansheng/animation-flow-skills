@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "review_id": "review_final_001",
+  "asset_id": "asset_final_film_001",
+  "technical_check": {
+    "file_valid": true,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "duration_frames": 720
+  },
+  "visual_check": {
+    "character_consistency": "passed",
+    "scene_consistency": "passed",
+    "motion_quality": "passed",
+    "composition": "passed"
+  },
+  "issues": [],
+  "export": {
+    "format": "mp4",
+    "resolution": "1920x1080",
+    "fps": 24,
+    "status": "ready_for_export"
+  },
+  "metadata": {
+    "sequence_title": "The Little Cat",
+    "shot_count": 6,
+    "runtime_seconds": 30,
+    "reviewed_assets": [
+      "asset_video_shot_001",
+      "asset_video_shot_002",
+      "asset_video_shot_003",
+      "asset_video_shot_004",
+      "asset_video_shot_005",
+      "asset_video_shot_006"
+    ]
+  }
+}

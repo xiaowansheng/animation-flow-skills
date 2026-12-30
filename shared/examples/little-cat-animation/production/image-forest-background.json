@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "generation_id": "image_gen_forest_001",
+  "image_purpose": "scene_background",
+  "prompt": "Wide 16:9 2D cartoon background of an enchanted forest with a winding center path, tall old trees, distant hills and soft daylight from the top left. Warm green and gold palette, layered foreground grass and flowers, open midground path, empty stage with no characters.",
+  "negative_constraints": [
+    "No characters",
+    "Do not block the center path",
+    "No text or watermark"
+  ],
+  "aspect_ratio": "16:9",
+  "reference_assets": [],
+  "result": {
+    "asset_id": "asset_forest_001",
+    "file_uri": "assets/scenes/forest.png",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "metadata": {
+    "scene_id": "forest_001",
+    "scene_profile": "scenes/forest.json",
+    "prompt_standard": "nine_component"
+  },
+  "prompt_components": {
+    "subject": "empty enchanted forest background with a winding center path",
+    "action": "static environment (no character action)",
+    "environment": "tall old trees, distant hills, foreground grass and flowers, soft daylight shafts",
+    "composition": "wide layered foreground/midground/background with the center path left clear",
+    "camera": "wide establishing static view at eye level",
+    "lighting": "soft daylight from the top left with warm green and gold tones",
+    "style": "clean 2D cartoon background painting",
+    "constraints": "no characters, do not block the center path, no text or watermark",
+    "references": "forest_001 scene profile"
+  }
+}
