@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_005",
+  "duration_frames": 96,
+  "narrative_purpose": "Discovery: the cat finds the sunlit clearing and the little bird.",
+  "camera_plan": {
+    "shot_type": "wide_shot",
+    "angle": "low_angle",
+    "movement": "push_in",
+    "movement_direction": "inward",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "center",
+    "foreground": "ferns framing the bottom corners",
+    "midground": "cat approaching a low branch with a small blue bird",
+    "background": "golden clearing and distant trees"
+  },
+  "continuity": {
+    "previous_shot": "shot_004",
+    "next_shot": "shot_006"
+  },
+  "generation_description": "A warm 2D cartoon low-angle wide shot. The orange cat pushes through ferns into a golden clearing and spots a small blue bird perched on a low branch. Warm afternoon sunlight floods the background. The camera pushes in gently as the cat steps closer, curious and careful."
+}

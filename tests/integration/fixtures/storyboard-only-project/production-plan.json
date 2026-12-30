@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "plan_storyboard_001",
+  "project_id": "project_storyboard_001",
+  "objective": "Create a 6-shot storyboard and shot plans from the existing Little Cat script.",
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "skill": "storyboard-generation",
+      "purpose": "Convert the existing 30-second script into timed storyboard shots.",
+      "inputs": {
+        "script": "script.json",
+        "visual_style": "2D cartoon",
+        "characters": [
+          "character_cat"
+        ],
+        "scenes": [
+          "scene_001",
+          "scene_002",
+          "scene_003"
+        ],
+        "aspect_ratio": "16:9",
+        "fps": 24
+      },
+      "outputs": [
+        "storyboard"
+      ],
+      "dependencies": [],
+      "approval_required": true,
+      "approval_level": "P2",
+      "parallel_group": "storyboard"
+    },
+    {
+      "task_id": "task_002",
+      "skill": "shot-planning",
+      "purpose": "Plan camera, composition, continuity and generation description for every shot.",
+      "inputs": {
+        "storyboard": "task_001.storyboard"
+      },
+      "outputs": [
+        "shot_plan"
+      ],
+      "dependencies": [
+        "task_001"
+      ],
+      "approval_required": true,
+      "approval_level": "P2",
+      "parallel_group": "shot_planning"
+    }
+  ],
+  "parallel_groups": [
+    [
+      "task_001"
+    ],
+    [
+      "task_002"
+    ]
+  ],
+  "approval_gates": [
+    {
+      "gate": "P2",
+      "skills": [
+        "storyboard-generation",
+        "shot-planning"
+      ],
+      "required": true
+    }
+  ],
+  "metadata": {
+    "scenario": "storyboard-only",
+    "reused_script": "script_001",
+    "design_reference": "skills/master/animflow-orchestrator/examples/storyboard-only-project.md"
+  }
+}

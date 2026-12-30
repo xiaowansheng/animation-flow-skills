@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "plan_character_001",
+  "project_id": "project_character_001",
+  "objective": "Design a reusable 2D cartoon character profile for Little Cat.",
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "skill": "character-design",
+      "purpose": "Create the Little Cat character profile with silhouette, palette, views and expressions.",
+      "inputs": {
+        "character_description": "A small orange cat with a white chest and a small red scarf.",
+        "personality": [
+          "Curious",
+          "Friendly",
+          "Brave"
+        ],
+        "visual_style": "2D cartoon",
+        "species": "Cat",
+        "costume_preferences": [
+          "small red scarf"
+        ]
+      },
+      "outputs": [
+        "character_profile"
+      ],
+      "dependencies": [],
+      "approval_required": true,
+      "approval_level": "P1",
+      "parallel_group": "character"
+    }
+  ],
+  "parallel_groups": [
+    [
+      "task_001"
+    ]
+  ],
+  "approval_gates": [
+    {
+      "gate": "P1",
+      "skills": [
+        "character-design"
+      ],
+      "required": true
+    }
+  ],
+  "metadata": {
+    "scenario": "character-only",
+    "design_reference": "skills/master/animflow-orchestrator/examples/character-only-project.md"
+  }
+}

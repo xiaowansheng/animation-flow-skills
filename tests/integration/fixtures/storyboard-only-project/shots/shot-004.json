@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_004",
+  "duration_frames": 192,
+  "narrative_purpose": "Tension and turn: a twig snap startles the cat, then a distant chirp ignites hope.",
+  "camera_plan": {
+    "shot_type": "medium_shot",
+    "angle": "eye_level",
+    "movement": "static",
+    "movement_direction": "none",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "left_third",
+    "foreground": "soft dark ferns at the bottom edge",
+    "midground": "cat curling up and listening",
+    "background": "dark hollow on the right with a faint warm glimmer far behind"
+  },
+  "continuity": {
+    "previous_shot": "shot_003",
+    "next_shot": "shot_005"
+  },
+  "generation_description": "A warm 2D cartoon medium static shot at eye level. A twig snaps and the small orange cat spins, curls up with its tail close, then lifts its ears as a soft two-note chirp floats through the trees. A faint warm glimmer appears deep in the dark forest hollow. Gentle, suspenseful then hopeful mood."
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "report_storyboard_001",
+  "plan_id": "plan_storyboard_001",
+  "project_id": "project_storyboard_001",
+  "status": "completed",
+  "summary": "Storyboard with 6 shots (720 frames) and 6 shot plans completed from the existing script; approved at P2.",
+  "task_results": [
+    {
+      "task_id": "task_001",
+      "skill": "storyboard-generation",
+      "status": "completed",
+      "outputs": {
+        "storyboard": "storyboard_001"
+      },
+      "output_paths": [
+        "storyboard.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_001",
+        "skill_name": "storyboard-generation",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "shot_coverage",
+            "status": "passed"
+          },
+          {
+            "name": "frame_sum",
+            "status": "passed"
+          },
+          {
+            "name": "reference_validity",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    {
+      "task_id": "task_002",
+      "skill": "shot-planning",
+      "status": "completed",
+      "outputs": {
+        "shot_plan": [
+          "shot_001",
+          "shot_002",
+          "shot_003",
+          "shot_004",
+          "shot_005",
+          "shot_006"
+        ]
+      },
+      "output_paths": [
+        "shots/shot-001.json",
+        "shots/shot-002.json",
+        "shots/shot-003.json",
+        "shots/shot-004.json",
+        "shots/shot-005.json",
+        "shots/shot-006.json"
+      ],
+      "quality_report": {
+        "schema_version": "1.0.0",
+        "review_id": "quality_task_002",
+        "skill_name": "shot-planning",
+        "status": "passed",
+        "checks": [
+          {
+            "name": "camera_motivation",
+            "status": "passed"
+          },
+          {
+            "name": "composition_clarity",
+            "status": "passed"
+          },
+          {
+            "name": "continuity_chain",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "recommendations": []
+      }
+    }
+  ],
+  "quality_summary": {
+    "passed": true,
+    "status": "passed",
+    "issue_count": 0,
+    "report_count": 2,
+    "blocking_issues": 0,
+    "details": "Storyboard and shot plans passed schema, frame math, reference and continuity checks."
+  },
+  "approvals": [
+    {
+      "gate": "P2",
+      "status": "approved",
+      "approved_by": "user",
+      "notes": "Storyboard and shot plans approved."
+    }
+  ],
+  "remaining_items": [],
+  "metadata": {
+    "scenario": "storyboard-only",
+    "skills_executed": [
+      "storyboard-generation",
+      "shot-planning"
+    ],
+    "reused_script_id": "script_001"
+  }
+}

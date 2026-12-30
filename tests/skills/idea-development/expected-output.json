@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "idea_id": "idea_001",
+  "title": "The Little Cat",
+  "logline": "A little cat searches for a friend in a forest.",
+  "theme": "Friendship",
+  "genre": "Adventure",
+  "target_audience": "Children",
+  "tone": "Warm and playful",
+  "visual_style": "2D cartoon",
+  "duration_seconds": 30,
+  "main_characters": [
+    "character_cat"
+  ],
+  "story_conflict": "The cat gets lost in a forest.",
+  "story_goal": "Find a new friend.",
+  "creative_direction": "A warm story about friendship."
+}

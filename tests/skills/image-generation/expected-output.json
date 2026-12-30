@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "generation_id": "image_gen_001",
+  "image_purpose": "character_design",
+  "prompt": "A cute small round orange cat character with a white chest, green eyes and a small red scarf, front three-quarter view, clean 2D cartoon model sheet, soft shading, warm friendly expression, plain neutral background.",
+  "negative_constraints": [
+    "Do not change the orange fur color",
+    "Do not remove the red scarf"
+  ],
+  "aspect_ratio": "1:1",
+  "reference_assets": [],
+  "result": {
+    "asset_id": "asset_cat_001",
+    "file_uri": "assets/cat.png",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "A cute small round orange cat with a white chest, green eyes and a small red scarf",
+    "action": "sitting in a front three-quarter view with a warm, friendly expression",
+    "environment": "plain neutral background",
+    "composition": "character centered with a clear readable silhouette in square framing",
+    "camera": "full-body character design view at eye level",
+    "lighting": "soft even studio lighting",
+    "style": "clean 2D cartoon model sheet with soft shading",
+    "constraints": "preserve orange fur, white chest, green eyes and small red scarf; keep silhouette readable",
+    "references": "none (first concept sheet); style follows the 2D cartoon project look"
+  }
+}

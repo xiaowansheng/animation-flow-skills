@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_006",
+  "duration_frames": 96,
+  "narrative_purpose": "Resolution: the cat frees the bird and their friendship begins.",
+  "camera_plan": {
+    "shot_type": "medium_shot",
+    "angle": "eye_level",
+    "movement": "slow_pull_out",
+    "movement_direction": "outward",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "center",
+    "foreground": "soft sunlit grass",
+    "midground": "cat and little bird in a warm two-shot",
+    "background": "golden clearing with soft blurred trees"
+  },
+  "continuity": {
+    "previous_shot": "shot_005",
+    "next_shot": null
+  },
+  "generation_description": "A warm 2D cartoon medium two-shot at eye level in the golden clearing. The small orange cat gently tugs a leaf free from the little blue bird's wing; the bird hops onto the cat's head and the friends trot off together. The camera pulls out slowly into warm afternoon light, ending on a joyful, harmonious frame."
+}

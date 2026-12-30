@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "video_generation_id": "video_gen_001",
+  "shot_id": "shot_001",
+  "prompt": "A small orange cat with a white chest and a small red scarf bounds through tall grass at the forest edge, chasing a blue butterfly toward two old trees. Warm 2D cartoon style, eye-level wide shot, camera pans gently from left to right, soft daylight, playful rhythm.",
+  "reference_assets": [
+    "asset_cat_001",
+    "asset_forest_001"
+  ],
+  "duration_frames": 96,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "motion_requirements": [
+    "Natural bounding and walking motion",
+    "Stable character appearance",
+    "Smooth camera movement left to right"
+  ],
+  "capability_requirements": [
+    "image reference input",
+    "clip duration up to 96 frames at 24 fps"
+  ],
+  "result": {
+    "asset_id": "video_001",
+    "file_uri": "assets/shot_001.mp4",
+    "status": "completed"
+  },
+  "quality_check": {
+    "passed": true,
+    "issues": []
+  },
+  "prompt_components": {
+    "subject": "A small orange cat with a white chest and a small red scarf chasing a blue butterfly",
+    "action": "bounds through tall grass and slows at the forest edge",
+    "environment": "sunlit forest edge with two old trees and a winding path",
+    "composition": "wide eye-level shot with the cat in the left third and the butterfly leading right",
+    "camera": "gentle pan from left to right",
+    "lighting": "soft daylight with warm highlights",
+    "style": "warm 2D cartoon",
+    "constraints": "stable character identity, natural bounding/walking motion, smooth camera movement, no invented plot",
+    "references": "asset_cat_001 character turnaround and asset_forest_001 background"
+  }
+}
