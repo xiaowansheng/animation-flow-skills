@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment & OS files
+.env
+.env.local
+.DS_Store
+*.log
+
+# Local agent planning scratchpads
+task_plan.md
+findings.md
+progress.md
