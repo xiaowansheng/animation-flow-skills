@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "plan_001",
+  "project_id": "project_001",
+  "objective": "Create a 30-second 2D animation",
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "skill": "idea-development",
+      "purpose": "Develop the animation concept",
+      "inputs": {
+        "user_idea": "A little cat searches for a friend in a forest."
+      },
+      "outputs": [
+        "idea"
+      ],
+      "dependencies": [],
+      "approval_required": false,
+      "approval_level": "P0",
+      "parallel_group": "g1"
+    },
+    {
+      "task_id": "task_002",
+      "skill": "story-writing",
+      "purpose": "Write the story",
+      "inputs": {
+        "idea": "task_001.idea"
+      },
+      "outputs": [
+        "story"
+      ],
+      "dependencies": [
+        "task_001"
+      ],
+      "approval_required": true,
+      "approval_level": "P0",
+      "parallel_group": "g2"
+    }
+  ],
+  "parallel_groups": [
+    [
+      "task_001"
+    ],
+    [
+      "task_002"
+    ]
+  ],
+  "approval_gates": [
+    {
+      "gate": "P0",
+      "skills": [
+        "story-writing"
+      ],
+      "required": true
+    }
+  ],
+  "metadata": {}
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "character_cat",
+  "target_summary": {
+    "shot_id": "shot_001",
+    "pose": "walking",
+    "expression": "curious",
+    "costume": "red scarf"
+  },
+  "identity_constraints": {
+    "species": "cat",
+    "fur_color": "orange",
+    "eye_color": "green",
+    "body_shape": "small_and_round",
+    "distinctive_features": [
+      "white_chest",
+      "red_scarf"
+    ],
+    "accessories": [
+      "red_scarf"
+    ]
+  },
+  "consistency_checks": [
+    {
+      "attribute": "fur_color",
+      "expected": "orange",
+      "priority": "high",
+      "status": "pass",
+      "notes": "Core coat color must remain consistent under forest lighting."
+    },
+    {
+      "attribute": "eye_color",
+      "expected": "green",
+      "priority": "high",
+      "status": "pass"
+    },
+    {
+      "attribute": "body_shape",
+      "expected": "small_and_round",
+      "priority": "high",
+      "status": "pass"
+    },
+    {
+      "attribute": "accessories",
+      "expected": "red_scarf",
+      "priority": "high",
+      "status": "pass"
+    },
+    {
+      "attribute": "pose",
+      "expected": "walking",
+      "priority": "medium",
+      "status": "pass",
+      "notes": "Pose and expression are allowed variation, not identity drift."
+    }
+  ],
+  "generation_constraints": [
+    "Preserve the original character identity.",
+    "Do not change the orange fur color.",
+    "Keep the green eyes and small, round body proportions.",
+    "Keep the white chest marking and the small red scarf.",
+    "Allow curious, happy, sad, surprised or angry expressions without altering identity anchors."
+  ],
+  "mismatches": [],
+  "correction_suggestions": []
+}

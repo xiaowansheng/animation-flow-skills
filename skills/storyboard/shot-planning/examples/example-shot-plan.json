@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "shot_id": "shot_001",
+  "duration_frames": 96,
+  "narrative_purpose": "Establish the cat's playful curiosity and draw it away from the safe path.",
+  "camera_plan": {
+    "shot_type": "wide_shot",
+    "angle": "eye_level",
+    "movement": "slow_pan",
+    "movement_direction": "left_to_right",
+    "focus_target": "character_cat"
+  },
+  "composition": {
+    "subject_position": "left_center",
+    "foreground": "tall grass",
+    "midground": "cat and butterfly on a sunlit path",
+    "background": "forest edge with two old trees"
+  },
+  "continuity": {
+    "previous_shot": null,
+    "next_shot": "shot_002"
+  },
+  "generation_description": "A warm 2D cartoon wide shot of a small orange cat bounding through tall grass after a blue butterfly, with the camera panning gently from left to right at eye level and ending as the cat reaches two old trees at the forest edge."
+}

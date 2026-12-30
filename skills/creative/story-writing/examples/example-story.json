@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "story_id": "story_001",
+  "title": "The Little Cat",
+  "synopsis": "A curious little cat follows a butterfly into a forest and loses sight of the path home. As the woods grow dark and strange, the cat braves shadows and loneliness until a warm clearing and a tiny lost bird show that friendship is closer than it thought.",
+  "acts": [
+    {
+      "act_id": "act_001",
+      "name": "Beginning",
+      "description": "The cat follows a butterfly past the forest edge and realizes the path home has disappeared behind the trees.",
+      "duration_frames": 192
+    },
+    {
+      "act_id": "act_002",
+      "name": "Conflict",
+      "description": "Alone among shifting shadows, the cat tries to retrace its steps, braves a dark hollow and calls out with no answer.",
+      "duration_frames": 336
+    },
+    {
+      "act_id": "act_003",
+      "name": "Resolution",
+      "description": "The cat reaches a sunlit clearing, hears a tiny chirp and helps a little bird, and the two become friends.",
+      "duration_frames": 192
+    }
+  ],
+  "ending": "The cat finds friendship in the sunlit clearing.",
+  "character_ids": [
+    "character_cat"
+  ]
+}
